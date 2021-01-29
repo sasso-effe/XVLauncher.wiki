@@ -7,7 +7,7 @@ Welcome to the XVLauncher wiki!
 <table>
 <tbody>
 <tr>
-<td><a href="#downloader">Downloader</a></td>
+<td><a href="https://github.com/sasso-effe/XVLauncher/wiki#downloader">Downloader</a></td>
 <td><a href="#mainwindow">MainWindow</a></td>
 </tr>
 <tr>
