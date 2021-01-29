@@ -1,6 +1,6 @@
 
 # XVLauncher
-Welcome to the XVLauncher wiki!
+Welcome to the XVLauncher wiki! It is work in progress at the moment, but you can check all the documentation in the README file.
 
 
 ## Documentation
