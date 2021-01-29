@@ -3,7 +3,7 @@
 Welcome to the XVLauncher wiki!
 
 
-##Documentation
+## Documentation
 <table>
 <tbody>
 <tr>
