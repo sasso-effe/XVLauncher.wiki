@@ -11,10 +11,10 @@ Constructor method.
 
 ### Download
 
-Template method that only handle exceptions and do some simples GUI changes. Real Download implementation is delegated to sublasses that must implement the abstract method <a href="#downloader.downloadimplementation">Downloader.DownloadImplementation</a>.
+Template method that only handle exceptions and do some simples GUI changes. Real Download implementation is delegated to sublasses that must implement the abstract method <a href="https://github.com/sasso-effe/XVLauncher/wiki/Downloader#downloadimplementation">Downloader.DownloadImplementation</a>.
 
 
 
 ### DownloadImplementation
 
-Abstract method to be implemented by subclasses, that must provide download implementation, possibly asynchronously.  It is called by the template method <a href="#downloader.download">Downloader.Download</a>
+Abstract method to be implemented by subclasses, that must provide download implementation, possibly asynchronously.  It is called by the template method <a href="https://github.com/sasso-effe/XVLauncher/wiki/Downloader#download">Downloader.Download</a>
