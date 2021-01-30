@@ -6,5 +6,5 @@ Constructor method.
 
 | Name | Description |
 | ---- | ----------- |
-| window | *XVLauncher.MainWindow*<br><a href="#mainwindow">MainWindow</a> where are placed GUI elements to be updated to show progress. |
+| window | *XVLauncher.MainWindow*<br><a href="https://github.com/sasso-effe/XVLauncher/wiki/MainWindow">MainWindow</a> where are placed GUI elements to be updated to show progress. |
 | url | *System.String*<br>mega.nz link to download a .zip including the .exe to be launched and all the files needed. |
