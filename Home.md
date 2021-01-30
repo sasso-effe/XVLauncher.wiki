@@ -1,6 +1,6 @@
 
 # XVLauncher
-Welcome to the XVLauncher wiki! It is work in progress at the moment, but you can check all the documentation in the README file.
+Welcome to the XVLauncher wiki! It is work in progress at the moment, and it contains only a very basic documnetation
 
 
 ## Documentation
@@ -8,20 +8,20 @@ Welcome to the XVLauncher wiki! It is work in progress at the moment, but you ca
 <tbody>
 <tr>
 <td><a href="https://github.com/sasso-effe/XVLauncher/wiki/Downloader">Downloader</a></td>
-<td><a href="#mainwindow">MainWindow</a></td>
+<td><a href="https://github.com/sasso-effe/XVLauncher/wiki/MainWindow">MainWindow</a></td>
 </tr>
 <tr>
-<td><a href="#megadownloader">MegaDownloader</a></td>
-<td><a href="#phpmanager">PhpManager</a></td>
+<td><a href="https://github.com/sasso-effe/XVLauncher/wiki/MegaDownloader">MegaDownloader</a></td>
+<td><a href="https://github.com/sasso-effe/XVLauncher/wiki/PhpManager">PhpManager</a></td>
 </tr>
 
 <tr>
-<td><a href="#securitymanager">SecurityManager</a></td>
-<td><a href="#updatedownloader">UpdateDownloader</a></td>
+<td><a href="https://github.com/sasso-effe/XVLauncher/wiki/SecurityManager">SecurityManager</a></td>
+<td><a href="https://github.com/sasso-effe/XVLauncher/wiki/UpdateDownloader">UpdateDownloader</a></td>
 </tr>
 <tr>
-<td><a href="#updatehandler">UpdateHandler</a></td>
-<td><a href="#webdownloader">WebDownloader</a></td>
+<td><a href="https://github.com/sasso-effe/XVLauncher/wiki/UpdateHandler">UpdateHandler</a></td>
+<td><a href="https://github.com/sasso-effe/XVLauncher/wiki/WebDownloader">WebDownloader</a></td>
 </tr>
 </tbody>
 </table>
