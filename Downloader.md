@@ -1,4 +1,4 @@
-Abstract class that provides the template method Download(). It is implemented by <a href="#webdownloader">WebDownloader</a> and <a href="#megadownloader">MegaDownloader</a>.
+Abstract class that provides the template method Download(). It is implemented by <a href="https://github.com/sasso-effe/XVLauncher/wiki/WebDownloader">WebDownloader</a> and <a href="https://github.com/sasso-effe/XVLauncher/wiki/MegaDownloader">MegaDownloader</a>.
 
 ### Constructor(window, url)
 
@@ -6,7 +6,7 @@ Constructor method.
 
 | Name | Description |
 | ---- | ----------- |
-| window | *XVLauncher.MainWindow*<br><a href="#mainwindow">MainWindow</a> instance where are placed GUI elements to be updated to show progress. |
+| window | *XVLauncher.MainWindow*<br><a href="https://github.com/sasso-effe/XVLauncher/wiki/MainWindow">MainWindow</a> instance where are placed GUI elements to be updated to show progress. |
 | url | *System.String*<br> |
 
 ### Download
