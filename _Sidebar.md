@@ -1,1 +1,1 @@
-<img src="https://github.com/sasso-effe/XVLauncher/blob/main/Resources/splash.png?raw=true" width="200" height="150">
+<img src="https://github.com/sasso-effe/XVLauncher/blob/main/Resources/splash.png?raw=true" width="240" height="180">
